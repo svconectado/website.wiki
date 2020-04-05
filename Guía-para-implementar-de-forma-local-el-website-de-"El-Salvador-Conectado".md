@@ -25,7 +25,7 @@ Para poder proseguir hay que descomprimir el archivo de `Wordpress` que fué des
   - Abrir consola y entrar con permisos de `super usuario(root)`
   - Brindar permisos de escritura a la ruta `/var/www/html` con el comando
 
-    > `chmod 777 /var/www/html`
+    > `chmod 755 /var/www/html`
   - Mover la carpeta de `wordpress` a la ruta `/var/www/html`
 
 **2. Instalar plugins de `Wordpress` necesarios**
