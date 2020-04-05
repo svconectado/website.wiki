@@ -17,15 +17,16 @@ Luego de haber instalado los requerimientos listados, hay que seguir ciertos pas
 
 **1. Agregar carpeta del proyecto `wordpress` al servidor `PHP`**
 
-Para poder proseguir hay que descomprimir el archivo de `Wordpress` que fué descargado. Ahora se procede con mover la carpeta descomprimida hacia la ruta donde se almacenan nuestros proyectos `PHP`. Seguir las instrucciones según el `S.O(Sistema Operativo)` que se esté utilizando.
+Para poder proseguir hay que descomprimir el archivo de `Wordpress` que fué descargado. Ahora se procede con mover la carpeta descomprimida hacia la ruta donde se almacenan nuestros proyectos `PHP`. Seguir las instrucciones según el S.O (Sistema Operativo) que se esté utilizando.
 
 - [Windows](https://www.santiagobarrionuevo.com/ejecutar-codigo-php-en-nuestra-pc-con-wamp/)
 - GNU/Linux
 
   - Abrir consola y entrar con permisos de `super usuario(root)`
   - Brindar permisos de escritura a la ruta `/var/www/html` con el comando
-
-    > `chmod 755 /var/www/html`
+    ```bash
+      chmod 755 /var/www/html
+    ```
   - Mover la carpeta de `wordpress` a la ruta `/var/www/html`
 
 **2. Instalar plugins de `Wordpress` necesarios**
@@ -40,13 +41,15 @@ Se necesitan instalar dos plugins:
   - Ingresar a la carptea que contiene el proyecto de `Wordpress`
   - Ingresar a la carpeta `wp-content/plugins`
   - Abrir la consola del S.O en la ruta de la carpeta `wp-content/plugins`
-  - Clonar [wp-graphql](https://github.com/wp-graphql/wp-graphql) con el comando;
+  - Clonar [wp-graphql](https://github.com/wp-graphql/wp-graphql) con el comando
+```git
+git clone https://github.com/wp-graphql/wp-graphql
+```
 
-> `git clone https://github.com/wp-graphql/wp-graphql`
-
-- Clonar [wp-graphiql](https://github.com/wp-graphql/wp-graphiql) con el comando;
-
-> `git clone https://github.com/wp-graphql/wp-graphiql`
+- Clonar [wp-graphiql](https://github.com/wp-graphql/wp-graphiql) con el comando
+```git
+git clone https://github.com/wp-graphql/wp-graphiql
+```
 
 **Activación de los plugins**
 
@@ -75,7 +78,7 @@ Posteriormente entrar a la dirección `http://localhost/wordpress/wp-admin` para
       ![Permalinks](https://user-images.githubusercontent.com/13499566/78511089-3992bf00-7757-11ea-8030-8acab2e71568.png)
 
   - Verificar que el endpoint de `graphql` está configurado correctamente y que podremos hacer uso de el.
-    Entrar a la ruta donde se encuentra el proyecto de `Wordpress`; `http://localhost/wordpress/graphql`, se tendrá que mostrar un mensaje como el siguiente el cual confirma que está bien configurado nuestro endpoint;
+    Entrar a la ruta donde se encuentra el proyecto de `Wordpress` http://localhost/wordpress/graphql, se tendrá que mostrar un mensaje como el siguiente el cual confirma que está bien configurado nuestro endpoint
 
     ```json
     {
@@ -92,9 +95,10 @@ Posteriormente entrar a la dirección `http://localhost/wordpress/wp-admin` para
 
 **1. Instalar [`gatsby`](https://www.gatsbyjs.org/tutorial/part-zero/#using-the-gatsby-cli) de manera global**
 
-Abrir la consola del S.O(Sistema Operativo), digitar;
-
->`npm install -g gatsby-cli`
+Abrir la consola del S.O(Sistema Operativo), digitar
+```bash
+npm install -g gatsby-cli
+```
 
 **2. Clonar el repositorio del website de `El Salvador Conectado`**
 
@@ -102,9 +106,10 @@ Abrir la consola del S.O(Sistema Operativo), digitar;
 
   - Debes de entrar a la dirección de archivos donde gustar tener el proyecto del website
   - Abrir la consola del S.O en la dirección ya escogida
-  - Clonar el repositorio con el siguiente comando;
-
-    > `git clone https://github.com/svconectado/website`
+  - Clonar el repositorio con el siguiente comando
+  ```git
+  git clone https://github.com/svconectado/website
+  ```
 
 **3. Configurar el proyecto del `website`**
 
@@ -112,23 +117,25 @@ Abrir la consola del S.O(Sistema Operativo), digitar;
 
   - Entrar a la carpeta del `website`
   - Abrir con un editor de texto el archivo llamado `gatsby-config.js`
-  - Modificar donde encuentres el atributo `url:` ya que tienes que colocar la ruta donde se encuentra el endpoint de `Wordpress` que hace uso de `graphql`, el cual en éste ejemplo fué; `http://localhost/wordpress/graphql`
+  - Modificar donde encuentres el atributo `url:` ya que tienes que colocar la ruta donde se encuentra el endpoint de `Wordpress` que hace uso de `graphql`, el cual en éste ejemplo fué http://localhost/wordpress/graphql
   - Guardar el archivo `gatsby-config.js`
-  - En la misma ruta raiz donde se encuentra el proyecto de `website` abrir la consola del S.O y digitar el comando;
+  - En la misma ruta raiz donde se encuentra el proyecto de `website` abrir la consola del S.O y digitar el comando
+  ```bash
+  npm install
+  ```
 
-     > `npm install`
+  - Para empezar el funcionamiento del website, digitar el comando
+  ```bash
+  npm run develop
+  ```
 
-  - Para empezar el funcionamiento del website, digitar el comando;
-
-     > `npm run develop`
-
-    Al terminar de hacer los procesos necesarios te dará la instrucción que ya puedes acceder a el sitio desde la ruta `http://localhost:8000/` y con ese dar por finalizado el proceso de configuración local del sitio web de `El Salvador Conectado`
+    Al terminar de hacer los procesos necesarios te dará la instrucción que ya puedes acceder a el sitio desde la ruta [http://localhost:8000/](http://localhost:8000/) y con ese dar por finalizado el proceso de configuración local del sitio web de `El Salvador Conectado`
 
 <br>
 
 **[Errores] Posibles errores a la hora de compilar el proyecto con el comando `npm run develop`:**
 
-Si se muestra en consola o en el navegador un mensaje como el siguiente, quiere decir que nuestro `Wordpress` no tiene contenido para mostrar, por tal motivo trata de agregar contenido básico desde la ruta de administración de `Wordpess`; `http://localhost/wordpress/wp-admin` y con eso debería de bastar para que el error no se siga mostrando.
+Si se muestra en consola o en el navegador un mensaje como el siguiente, quiere decir que nuestro `Wordpress` no tiene contenido para mostrar, por tal motivo trata de agregar contenido básico desde la ruta de administración de `Wordpess` http://localhost/wordpress/wp-admin y con eso debería de bastar para que el error no se siga mostrando.
 
 ![Errores](https://user-images.githubusercontent.com/13499566/78511801-ad839600-775c-11ea-80b6-aabc90ee9979.png)
 
