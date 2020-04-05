@@ -1,6 +1,9 @@
 ## Guía para manejo de repositorio Github
 Esta guía contiene una guía para configurar el repositorio local y enviar las contribuciones desarrolladas al repositorio remoto.
-
+### Requerimientos
+* Node.js
+* npm
+* Git
 ### Configuración de en repositorio local
 1. Clonar repositorio en carpeta de nuestro equipo local<br/>
 `git clone https://github.com/svconectado/website.git`
