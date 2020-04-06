@@ -31,8 +31,9 @@ Esta guía contiene una guía para configurar el repositorio local y enviar las 
 3. Crear pull request de cambios de push anterior<br/>
 
 Cambiamos a branch: **feature/nombre-de-lo-que-vas-a-hacer** en repositorio remoto.<br/>
-
+![PR1](https://user-images.githubusercontent.com/15863634/78513584-fe4dbb80-7769-11ea-8639-3b18e3b7bc5c.jpg)
 Llenamos todo el formato solicitado del pull request  y lo creamos.<br/>
+![PR2](https://user-images.githubusercontent.com/15863634/78513638-669c9d00-776a-11ea-9ba5-fbc8f3a66482.jpg)
 
 ### Cuando cambios son aceptados e incluidos en branch master de repositorio remoto
 1. Eliminamos la branch local<br/>
