@@ -28,5 +28,16 @@ Esta guía contiene una guía para configurar el repositorio local y enviar las 
 2. Realizar push a branch **feature/nombre-de-lo-que-vas-a-hacer** en repositorio remoto<br/>
 `git push -u origin feature/nombre-de-lo-que-vas-a-hacer`
 
-3. Crear pull request de cambios de push<br/>
-Cambiamos a branch: **feature/nombre-de-lo-que-vas-a-hacer** en repositorio remoto.
+3. Crear pull request de cambios de push anterior<br/>
+
+Cambiamos a branch: **feature/nombre-de-lo-que-vas-a-hacer** en repositorio remoto.<br/>
+
+Llenamos todo el formato solicitado del pull request  y lo creamos.<br/>
+
+### Cuando cambios son aceptados e incluidos en branch master de repositorio remoto
+1. Eliminamos la branch local<br/>
+`git checkout master`<br/>
+`git branch -d feature/nombre-de-lo-que-vas-a-hacer`
+2. Realizamos pull del repositorio remoto al local<br/>
+`git pull origin master`
+
