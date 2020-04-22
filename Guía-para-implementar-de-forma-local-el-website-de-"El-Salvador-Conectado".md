@@ -31,14 +31,16 @@ Para poder proseguir hay que descomprimir el archivo de `Wordpress` que fué des
 
 **2. Instalar plugins de `Wordpress` necesarios**
 
-Se necesitan instalar dos plugins:
+Se necesitan instalar cuatro plugins:
 
 - [wp-graphql](https://github.com/wp-graphql/wp-graphql)
 - [wp-graphiql](https://github.com/wp-graphql/wp-graphiql)
+- [Advanced Custom Fields](https://www.advancedcustomfields.com/)
+- [WPGraphQL for Advanced Custom Fields](https://www.wpgraphql.com/acf/)
 
 **Proceso de instalación - Plugins**
 
-  - Ingresar a la carptea que contiene el proyecto de `Wordpress`
+  - Ingresar a la carpeta que contiene el proyecto de `Wordpress`
   - Ingresar a la carpeta `wp-content/plugins`
   - Abrir la consola del S.O en la ruta de la carpeta `wp-content/plugins`
   - Clonar [wp-graphql](https://github.com/wp-graphql/wp-graphql) con el comando
@@ -50,6 +52,13 @@ git clone https://github.com/wp-graphql/wp-graphql
 ```git
 git clone https://github.com/wp-graphql/wp-graphiql
 ```
+
+- Descargar el archivo que contiene el plugin [Advanced Custom Fields](https://www.advancedcustomfields.com/)
+- Descargar el archivo que contiene el plugin [WPGraphQL for Advanced Custom Fields](https://www.wpgraphql.com/acf/)
+- Entrar a tu carpeta de `Descargas` y descomprimir los archivos recién descargados, dentro de cada una de las dos carpetas extraídas hay otra que contiene el plugin, estas carpetas tienen como nombre `advanced-custom-fields` y `wp-graphql-acf` respectivamente.
+- Ingresar a la carpeta que contiene el proyecto de `Wordpress`
+- Ingresar a la carpeta `wp-content/plugins`
+- Pegar las carpetas `advanced-custom-fields` y `wp-graphql-acf` recién extraídas de los plugins descargados.
 
 **Activación de los plugins**
 
@@ -67,10 +76,16 @@ Posteriormente entrar a la dirección `http://localhost/wordpress/wp-admin` para
    - Activar los plugins
 
      ![Activar plugins](https://user-images.githubusercontent.com/13499566/78510927-fab03980-7755-11ea-9898-0e0fad45077d.png)
+     ![Activar plugins](https://user-images.githubusercontent.com/13499566/79944186-1db23d00-8428-11ea-8f70-59c8511c7715.png)
+     ![Activar plugins](https://user-images.githubusercontent.com/13499566/79944185-1d19a680-8428-11ea-90b9-ca692c374bf7.png)
 
-  - Una vez activados se mostrará el siguiente icono
 
-    ![Plugin Instalado](https://user-images.githubusercontent.com/13499566/78510952-23d0ca00-7756-11ea-9a05-91bac9d3e75a.png)
+
+  - Una vez activados se mostrará los siguientes iconos;
+ 
+    ![Plugin Instalado](https://user-images.githubusercontent.com/13499566/79944416-b052dc00-8428-11ea-997c-5b9efe5b356f.png)
+
+
 
   - Configurar [`permalinks`](https://wordpress.org/support/article/using-permalinks/) de `Wordpress`
     - Entrar al menú de configuración de `Wordpress`, seleccionar `Configuraciones` -> `Permalinks`, seleccionar `Post name` y guardar los cambios
