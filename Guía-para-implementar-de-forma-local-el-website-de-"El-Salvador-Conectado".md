@@ -116,7 +116,7 @@ Para éste método es necesario vaciar por completo la tabla `wp_posts` desde tu
 
 - Entrar al administrador de bases de datos y a la DB asignada para el proyecto de `Wordpress`
 - Vaciar la tabla `wp_posts`
-- Descargar la tabla `wp_posts` con todos los datos necesarios
+- Descargar la tabla `wp_posts` en el siguiente enlace; [WP_POSTS TABLE](https://github.com/svconectado/website/files/4519718/wp_posts.zip) con todos los datos necesarios
 - Descomprimir la tabla recién descargada
 - Importar la tabla dentro de la DB asignada a `Wordpress`
 - Ingresar a la administración de `Wordpress` y en el menú seleccionar la opción `Custom Fields`, el resultado debe de ser como en las siguientes imágenes, que comprueba que todo salió bien.
